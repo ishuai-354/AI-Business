@@ -1,0 +1,195 @@
+{
+  "retrieval": {
+    "n": 10,
+    "hit_top3": 10,
+    "hit_rate_top3": 1.0,
+    "detail": [
+      {
+        "query": "2024年比亚迪营业收入和净利润",
+        "expected": [
+          "E01",
+          "E02",
+          "E03",
+          "E15"
+        ],
+        "top3": [
+          "E01",
+          "E03",
+          "E05"
+        ],
+        "hit": true
+      },
+      {
+        "query": "2025年比亚迪营业收入 净利润 研发投入",
+        "expected": [
+          "E06",
+          "E07",
+          "E17"
+        ],
+        "top3": [
+          "E07",
+          "E05",
+          "E02"
+        ],
+        "hit": true
+      },
+      {
+        "query": "2023年比亚迪营收 净利润 毛利率",
+        "expected": [
+          "E04",
+          "E05"
+        ],
+        "top3": [
+          "E04",
+          "E05",
+          "E04"
+        ],
+        "hit": true
+      },
+      {
+        "query": "新能源汽车产业发展规划 政策 目标",
+        "expected": [
+          "E09",
+          "E10"
+        ],
+        "top3": [
+          "E09",
+          "E10",
+          "E09"
+        ],
+        "hit": true
+      },
+      {
+        "query": "2024年新能源汽车产销 渗透率",
+        "expected": [
+          "E11"
+        ],
+        "top3": [
+          "E11",
+          "E11",
+          "E03"
+        ],
+        "hit": true
+      },
+      {
+        "query": "2025年1-11月新能源汽车销量 出口",
+        "expected": [
+          "E12",
+          "E13"
+        ],
+        "top3": [
+          "E13",
+          "E08",
+          "E12"
+        ],
+        "hit": true
+      },
+      {
+        "query": "比亚迪2025年销量 海外销量 高端品牌",
+        "expected": [
+          "E07",
+          "E08",
+          "E16"
+        ],
+        "top3": [
+          "E16",
+          "E07",
+          "E07"
+        ],
+        "hit": true
+      },
+      {
+        "query": "比亚迪 消费者 研发投入 累計研发",
+        "expected": [
+          "E01",
+          "E02",
+          "E15"
+        ],
+        "top3": [
+          "E07",
+          "E03",
+          "E02"
+        ],
+        "hit": true
+      },
+      {
+        "query": "比亚迪 2025 年报 公告全文",
+        "expected": [
+          "E07",
+          "E15",
+          "E17"
+        ],
+        "top3": [
+          "E07",
+          "E15",
+          "E08"
+        ],
+        "hit": true
+      },
+      {
+        "query": "中国汽车工业协会 新能源汽车 11月产销",
+        "expected": [
+          "E12",
+          "E13"
+        ],
+        "top3": [
+          "E13",
+          "E13",
+          "E12"
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "evidence_coverage": {
+    "n": 9,
+    "covered": 9,
+    "coverage_rate": 1.0
+  },
+  "number_traceability": {
+    "n": 225,
+    "ok": 225,
+    "rate": 1.0,
+    "unmatched_sample": []
+  },
+  "rule_consistency": {
+    "n": 6,
+    "consistent": 5,
+    "determined_rate": 1.0,
+    "consistent_rate": 0.833,
+    "detail": [
+      {
+        "rule": "R1 营收同比>0 且 净利同比<0 → 增收不增利",
+        "status": "一致"
+      },
+      {
+        "rule": "R2 净利率下降 → 盈利质量承压",
+        "status": "一致"
+      },
+      {
+        "rule": "R3 渗透率提升>10pp → 行业进入规模放量后段",
+        "status": "一致"
+      },
+      {
+        "rule": "R4 海外占比>20% → 国际化成为重要增长极",
+        "status": "一致"
+      },
+      {
+        "rule": "R5 研发强度>6% → 技术投入处于高位",
+        "status": "一致"
+      },
+      {
+        "rule": "R6 纯电CR4>60% → 高集中度",
+        "status": "冲突（CR4 54.1% 未达 60%）"
+      }
+    ]
+  },
+  "latency": {
+    "n": 3,
+    "avg_sec": 3.38,
+    "max_sec": 4.74,
+    "llm_calls": 3,
+    "llm_elapsed_sec": 10.12,
+    "followup_with_citations": "3/3"
+  }
+}

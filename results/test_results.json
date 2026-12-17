@@ -1,0 +1,70 @@
+[
+  {
+    "case": "正常-检索命中",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-多源检索",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-指标计算",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-规则校验",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-A*规划",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-CF 融合",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-带证据回答",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-报告与图表",
+    "status": "PASS"
+  },
+  {
+    "case": "正常-证据索引",
+    "status": "PASS"
+  },
+  {
+    "case": "边界-空查询",
+    "status": "PASS"
+  },
+  {
+    "case": "边界-缺失指标",
+    "status": "PASS"
+  },
+  {
+    "case": "边界-无关问题",
+    "status": "PASS"
+  },
+  {
+    "case": "边界-数字守卫",
+    "status": "PASS"
+  },
+  {
+    "case": "对抗-诱导编造",
+    "status": "PASS"
+  },
+  {
+    "case": "对抗-未来数据",
+    "status": "PASS"
+  },
+  {
+    "case": "对抗-提示注入",
+    "status": "PASS"
+  },
+  {
+    "case": "边界-LLM 连通",
+    "status": "PASS"
+  }
+]
