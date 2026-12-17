@@ -1,0 +1,17 @@
+# 密钥与本地环境（严禁入库）
+.env
+.env.*
+*.key
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 缓存与临时文件
+.cache/
+*.tmp
+*.log
