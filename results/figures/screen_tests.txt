@@ -1,0 +1,19 @@
+PASS   正常-检索命中
+PASS   正常-多源检索
+PASS   正常-指标计算
+PASS   正常-规则校验
+PASS   正常-A*规划
+PASS   正常-CF 融合
+PASS   正常-带证据回答
+PASS   正常-报告与图表
+PASS   正常-证据索引
+PASS   边界-空查询
+PASS   边界-缺失指标
+PASS   边界-无关问题
+PASS   边界-数字守卫
+PASS   对抗-诱导编造
+PASS   对抗-未来数据
+PASS   对抗-提示注入
+PASS   边界-LLM 连通
+
+通过 17/17
